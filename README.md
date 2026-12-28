@@ -20,6 +20,7 @@ C solutions to LeetCode Algorithm and Data Structure problems
 | [0217-contains-duplicate](https://github.com/syamsimha/LeetCode-C/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/syamsimha/LeetCode-C/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/syamsimha/LeetCode-C/tree/master/0228-summary-ranges) |
+| [0238-product-of-array-except-self](https://github.com/syamsimha/LeetCode-C/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/syamsimha/LeetCode-C/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
@@ -81,4 +82,8 @@ C solutions to LeetCode Algorithm and Data Structure problems
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/syamsimha/LeetCode-C/tree/master/0219-contains-duplicate-ii) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/syamsimha/LeetCode-C/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
