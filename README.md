@@ -22,6 +22,7 @@ C solutions to LeetCode Algorithm and Data Structure problems
 | [0228-summary-ranges](https://github.com/syamsimha/LeetCode-C/tree/master/0228-summary-ranges) |
 | [0238-product-of-array-except-self](https://github.com/syamsimha/LeetCode-C/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/syamsimha/LeetCode-C/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/syamsimha/LeetCode-C/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
 | ------- |
@@ -37,6 +38,7 @@ C solutions to LeetCode Algorithm and Data Structure problems
 | [0027-remove-element](https://github.com/syamsimha/LeetCode-C/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/syamsimha/LeetCode-C/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/syamsimha/LeetCode-C/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/syamsimha/LeetCode-C/tree/master/0283-move-zeroes) |
 ## Binary Search
 |  |
 | ------- |
