@@ -23,6 +23,7 @@ C solutions to LeetCode Algorithm and Data Structure problems
 | [0238-product-of-array-except-self](https://github.com/syamsimha/LeetCode-C/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/syamsimha/LeetCode-C/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/syamsimha/LeetCode-C/tree/master/0283-move-zeroes) |
+| [0414-third-maximum-number](https://github.com/syamsimha/LeetCode-C/tree/master/0414-third-maximum-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -57,6 +58,7 @@ C solutions to LeetCode Algorithm and Data Structure problems
 | [0169-majority-element](https://github.com/syamsimha/LeetCode-C/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/syamsimha/LeetCode-C/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/syamsimha/LeetCode-C/tree/master/0268-missing-number) |
+| [0414-third-maximum-number](https://github.com/syamsimha/LeetCode-C/tree/master/0414-third-maximum-number) |
 ## Dynamic Programming
 |  |
 | ------- |
